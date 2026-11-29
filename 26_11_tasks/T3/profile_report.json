@@ -1,0 +1,363 @@
+{
+  "config": {
+    "sample_size": null,
+    "top_n_categories": 3,
+    "corr_threshold": 0.5,
+    "outlier_iqr_factor": 1.5,
+    "export_json_path": "profile_report.json"
+  },
+  "overview": {
+    "rows": 1000000,
+    "columns": 33,
+    "missing_cells": 0,
+    "duplicate_rows": 0,
+    "memory_mb": 631.83
+  },
+  "numeric_summary": [
+    {
+      "column": "price_inr",
+      "mean": 38356.44,
+      "std": 25017.07,
+      "min": 5000.0,
+      "median": 30304.0,
+      "max": 165485.0,
+      "outliers": 30775
+    },
+    {
+      "column": "launch_year",
+      "mean": 2021.5,
+      "std": 2.29,
+      "min": 2018.0,
+      "median": 2021.0,
+      "max": 2025.0,
+      "outliers": 0
+    },
+    {
+      "column": "5g_support",
+      "mean": 0.7,
+      "std": 0.46,
+      "min": 0.0,
+      "median": 1.0,
+      "max": 1.0,
+      "outliers": 0
+    },
+    {
+      "column": "dual_sim",
+      "mean": 0.8,
+      "std": 0.4,
+      "min": 0.0,
+      "median": 1.0,
+      "max": 1.0,
+      "outliers": 200245
+    },
+    {
+      "column": "expandable_storage",
+      "mean": 0.45,
+      "std": 0.5,
+      "min": 0.0,
+      "median": 0.0,
+      "max": 1.0,
+      "outliers": 0
+    },
+    {
+      "column": "water_resistance",
+      "mean": 0.4,
+      "std": 0.49,
+      "min": 0.0,
+      "median": 0.0,
+      "max": 1.0,
+      "outliers": 0
+    },
+    {
+      "column": "wireless_charging",
+      "mean": 0.3,
+      "std": 0.46,
+      "min": 0.0,
+      "median": 0.0,
+      "max": 1.0,
+      "outliers": 0
+    },
+    {
+      "column": "fingerprint_sensor",
+      "mean": 0.9,
+      "std": 0.3,
+      "min": 0.0,
+      "median": 1.0,
+      "max": 1.0,
+      "outliers": 99966
+    },
+    {
+      "column": "face_unlock",
+      "mean": 0.7,
+      "std": 0.46,
+      "min": 0.0,
+      "median": 1.0,
+      "max": 1.0,
+      "outliers": 0
+    },
+    {
+      "column": "gpu_score",
+      "mean": 3834.64,
+      "std": 2550.43,
+      "min": -1283.0,
+      "median": 3096.0,
+      "max": 16849.0,
+      "outliers": 29239
+    },
+    {
+      "column": "cpu_score",
+      "mean": 4794.49,
+      "std": 3166.14,
+      "min": -1473.0,
+      "median": 3845.0,
+      "max": 20272.0,
+      "outliers": 29764
+    },
+    {
+      "column": "screen_to_body_ratio",
+      "mean": 85.01,
+      "std": 5.77,
+      "min": 75.0,
+      "median": 85.01,
+      "max": 95.0,
+      "outliers": 0
+    },
+    {
+      "column": "colors_available",
+      "mean": 4.5,
+      "std": 1.71,
+      "min": 2.0,
+      "median": 5.0,
+      "max": 7.0,
+      "outliers": 0
+    },
+    {
+      "column": "warranty_years",
+      "mean": 1.5,
+      "std": 0.5,
+      "min": 1.0,
+      "median": 2.0,
+      "max": 2.0,
+      "outliers": 0
+    },
+    {
+      "column": "bluetooth_version",
+      "mean": 4.96,
+      "std": 0.39,
+      "min": 4.2,
+      "median": 5.1,
+      "max": 5.3,
+      "outliers": 199535
+    },
+    {
+      "column": "ram_gb",
+      "mean": 8.47,
+      "std": 3.7,
+      "min": 3.0,
+      "median": 8.0,
+      "max": 16.0,
+      "outliers": 0
+    },
+    {
+      "column": "storage_gb",
+      "mean": 173.0,
+      "std": 131.57,
+      "min": 64.0,
+      "median": 128.0,
+      "max": 512.0,
+      "outliers": 0
+    },
+    {
+      "column": "display_size_inch",
+      "mean": 6.2,
+      "std": 0.4,
+      "min": 5.5,
+      "median": 6.2,
+      "max": 6.9,
+      "outliers": 0
+    },
+    {
+      "column": "refresh_rate_hz",
+      "mean": 95.56,
+      "std": 29.63,
+      "min": 60.0,
+      "median": 90.0,
+      "max": 144.0,
+      "outliers": 0
+    },
+    {
+      "column": "battery_mah",
+      "mean": 4850.46,
+      "std": 887.3,
+      "min": 1149.0,
+      "median": 4888.0,
+      "max": 8543.0,
+      "outliers": 1986
+    },
+    {
+      "column": "fast_charging_w",
+      "mean": 41.69,
+      "std": 24.61,
+      "min": 18.0,
+      "median": 33.0,
+      "max": 100.0,
+      "outliers": 99966
+    },
+    {
+      "column": "rear_camera_mp",
+      "mean": 76.75,
+      "std": 47.23,
+      "min": 13.0,
+      "median": 64.0,
+      "max": 200.0,
+      "outliers": 86917
+    },
+    {
+      "column": "front_camera_mp",
+      "mean": 26.52,
+      "std": 16.1,
+      "min": 8.0,
+      "median": 32.0,
+      "max": 50.0,
+      "outliers": 0
+    },
+    {
+      "column": "weight_g",
+      "mean": 190.03,
+      "std": 20.01,
+      "min": 97.9,
+      "median": 190.0,
+      "max": 282.2,
+      "outliers": 6717
+    },
+    {
+      "column": "thickness_mm",
+      "mean": 8.25,
+      "std": 0.72,
+      "min": 7.0,
+      "median": 8.25,
+      "max": 9.5,
+      "outliers": 0
+    }
+  ],
+  "categorical_summary": [
+    {
+      "column": "brand",
+      "unique": 10,
+      "top_values": {
+        "Nothing": 100401,
+        "Xiaomi": 100276,
+        "Vivo": 100182
+      }
+    },
+    {
+      "column": "model_name",
+      "unique": 89990,
+      "top_values": {
+        "Xiaomi_9081": 28,
+        "Google_7822": 28,
+        "Oppo_3296": 28
+      }
+    },
+    {
+      "column": "os",
+      "unique": 2,
+      "top_values": {
+        "Android": 899934,
+        "iOS": 100066
+      }
+    },
+    {
+      "column": "build_material",
+      "unique": 3,
+      "top_values": {
+        "Metal": 334194,
+        "Plastic": 332988,
+        "Glass": 332818
+      }
+    },
+    {
+      "column": "wifi_version",
+      "unique": 3,
+      "top_values": {
+        "WiFi 5": 333997,
+        "WiFi 6E": 333277,
+        "WiFi 6": 332726
+      }
+    },
+    {
+      "column": "chipset",
+      "unique": 9,
+      "top_values": {
+        "Snapdragon 778G": 164896,
+        "Exynos 1380": 164688,
+        "Dimensity 900": 164201
+      }
+    },
+    {
+      "column": "display_type",
+      "unique": 3,
+      "top_values": {
+        "AMOLED": 400000,
+        "LCD": 321119,
+        "OLED": 278881
+      }
+    },
+    {
+      "column": "camera_setup",
+      "unique": 205,
+      "top_values": {
+        "Wide": 40203,
+        "Macro": 40015,
+        "Telephoto": 39865
+      }
+    }
+  ],
+  "high_correlations": [
+    {
+      "col_1": "price_inr",
+      "col_2": "gpu_score",
+      "correlation": 0.981
+    },
+    {
+      "col_1": "price_inr",
+      "col_2": "cpu_score",
+      "correlation": 0.987
+    },
+    {
+      "col_1": "price_inr",
+      "col_2": "ram_gb",
+      "correlation": 0.618
+    },
+    {
+      "col_1": "price_inr",
+      "col_2": "rear_camera_mp",
+      "correlation": 0.547
+    },
+    {
+      "col_1": "gpu_score",
+      "col_2": "cpu_score",
+      "correlation": 0.968
+    },
+    {
+      "col_1": "gpu_score",
+      "col_2": "ram_gb",
+      "correlation": 0.606
+    },
+    {
+      "col_1": "gpu_score",
+      "col_2": "rear_camera_mp",
+      "correlation": 0.536
+    },
+    {
+      "col_1": "cpu_score",
+      "col_2": "ram_gb",
+      "correlation": 0.61
+    },
+    {
+      "col_1": "cpu_score",
+      "col_2": "rear_camera_mp",
+      "correlation": 0.54
+    }
+  ]
+}
