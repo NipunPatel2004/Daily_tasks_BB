@@ -1,0 +1,23 @@
+artifact_path: file:///C:/Users/Lenovo/Downloads/brainybeam/TASK/24_11_tasks/T1/mlruns/1/models/m-8178c86669c8476f9c735ce2f3deecea/artifacts
+flavors:
+  python_function:
+    env:
+      conda: conda.yaml
+      virtualenv: python_env.yaml
+    loader_module: mlflow.sklearn
+    model_path: model.pkl
+    predict_fn: predict
+    python_version: 3.12.1
+  sklearn:
+    code: null
+    pickled_model: model.pkl
+    serialization_format: cloudpickle
+    sklearn_version: 1.5.2
+    skops_trusted_types: null
+mlflow_version: 3.18.0
+model_id: m-8178c86669c8476f9c735ce2f3deecea
+model_size_bytes: 2476144
+model_uuid: m-8178c86669c8476f9c735ce2f3deecea
+prompts: null
+run_id: c6b5197c47934d06a8a050c73add549e
+utc_time_created: '2026-11-29 11:34:22.022338'
